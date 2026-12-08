@@ -1,8 +1,8 @@
 # Eddhane Hicham
 
-- 🎓 Computer Science Student
-- 💻 Full-Stack Developer
-- 🕵️ Pentester & CTF Player (Hack The Box, picoCTF)
+-  Computer Science Student
+-  Full-Stack Developer
+-  Pentester & CTF Player (Hack The Box, picoCTF)
 
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
@@ -38,12 +38,6 @@ Odoo and more.
 ![Security](https://skillicons.dev/icons?i=kali,burpsuite,wireshark)
 
 Burp Suite · Nmap · Metasploit · Wireshark · Kali Linux · BeEF · enum4linux · SET · sqlmap · John the Ripper · Hydra · Gobuster
-
----
-
-## 🚧 Currently
-
-- Building my personal portfolio
 
 ---
 
