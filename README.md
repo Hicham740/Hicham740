@@ -2,7 +2,7 @@
 
 -  Computer Science Student
 -  Full-Stack Developer
--  Pentester & CTF Player (Hack The Box, picoCTF)
+-  Pentester & CTF Player 
 
 ---
 
